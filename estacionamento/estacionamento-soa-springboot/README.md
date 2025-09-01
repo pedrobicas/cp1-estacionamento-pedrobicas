@@ -1,6 +1,5 @@
 # API de Estacionamento — SOA (Spring Boot + Oracle + Swagger)
-Professor: Salatiel Luz Marinho • Data: 2025-09-01
-
+Pedro Bicas - RM99534
 Este projeto é um **exemplo funcional** para o desafio da disciplina de **SOA**:
 uma API REST de **Estacionamento** com CRUD de veículos e fluxo **check-in / check-out**.
 
